@@ -155,7 +155,7 @@
     {
       "slug": "zenful-youth",
       "name": "Zenful Youth",
-      "url": "https://idevtim.github.io/zenfulyouth/",
+      "url": "https://apps.apple.com/us/app/zenful-youth/id6761267909",
       "icon": "assets/icons/zenful-youth.png",
       "platform": "iOS",
       "accent": "v",
@@ -163,8 +163,7 @@
       "tags": [
         "SwiftUI",
         "Foundation Models"
-      ],
-      "status": "Coming soon"
+      ]
     },
     {
       "slug": "cage-break",
