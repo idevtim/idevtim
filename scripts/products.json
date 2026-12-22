@@ -1,5 +1,4 @@
 {
-  "liveProducts": 14,
   "products": [
     {
       "slug": "lunodb",
@@ -8,7 +7,6 @@
       "icon": "assets/icons/lunodb.png",
       "platform": "Desktop",
       "cask": "lunodb",
-      "accent": "t",
       "desc": "Query any database in plain English: MySQL, Postgres, MongoDB and 21 more.",
       "tags": [
         "Electron",
@@ -18,26 +16,16 @@
       "featured": {
         "shot": "assets/shots/lunodb.png",
         "kicker": "Desktop 2.19 · iOS 2.1 · 24 databases",
-        "desc": "Query MySQL, Postgres, MongoDB and 21 more in plain English. Run AI locally with Ollama or Apple Intelligence. Desktop 2.19 adds a Simplified Chinese interface, AI replies in Chinese and saved column widths. 120+ releases, 1,400+ features.",
+        "desc": "Query 24 databases in plain English. For private data, run AI locally with Ollama or Apple Intelligence. Desktop 2.19 adds a Simplified Chinese interface, AI replies in Chinese and saved column widths.",
         "tags": [
-          [
-            "Electron",
-            "t"
-          ],
-          [
-            "React Native",
-            "p"
-          ],
-          [
-            "TypeScript",
-            "v"
-          ],
-          [
-            "AI",
-            "y"
-          ]
-        ]
-      }
+          "Electron",
+          "React Native",
+          "TypeScript",
+          "AI"
+        ],
+        "tint": "#0f766e"
+      },
+      "category": "Database client"
     },
     {
       "slug": "lastseenup",
@@ -45,7 +33,6 @@
       "url": "https://lastseenup.com",
       "icon": "assets/icons/lastseenup.png",
       "platform": "iOS",
-      "accent": "p",
       "desc": "Uptime, heartbeat, SSL and domain monitoring that double-checks before it wakes you.",
       "tags": [
         "Laravel",
@@ -54,26 +41,16 @@
       "featured": {
         "shot": "assets/shots/lastseenup.png",
         "kicker": "Web · iOS · watchOS",
-        "desc": "Uptime, heartbeat, SSL and domain monitoring that confirms a failure over consecutive checks before it wakes you, then escalates from a Time Sensitive push to a phone call. Live Activities count the outage on your lock screen.",
+        "desc": "Last Seen Up checks your site again before waking you up. If the outage continues, it can follow a push alert with a phone call. Track the incident on your iPhone lock screen with Live Activities.",
         "tags": [
-          [
-            "Laravel",
-            "p"
-          ],
-          [
-            "SwiftUI",
-            "t"
-          ],
-          [
-            "watchOS",
-            "y"
-          ],
-          [
-            "APNs",
-            "v"
-          ]
-        ]
-      }
+          "Laravel",
+          "SwiftUI",
+          "watchOS",
+          "APNs"
+        ],
+        "tint": "#06b6d4"
+      },
+      "category": "Uptime monitoring"
     },
     {
       "slug": "isleta",
@@ -82,7 +59,6 @@
       "icon": "assets/icons/isleta.png",
       "platform": "macOS",
       "cask": "isleta",
-      "accent": "y",
       "desc": "The Dynamic Island for your Mac notch. Free and open source.",
       "tags": [
         "Swift",
@@ -91,26 +67,16 @@
       "featured": {
         "shot": "assets/shots/isleta.png",
         "kicker": "macOS · Open source · MIT",
-        "desc": "A free Dynamic Island for the Mac notch: next meeting, weather, music, AirPods battery, timers and a drop shelf that converts and transcribes on device. Rain falls inside the island. No account, no telemetry.",
+        "desc": "See your next meeting, control music and check your AirPods battery from the Mac notch. Drop in an audio file to transcribe it on your Mac. Isleta is free and works without an account.",
         "tags": [
-          [
-            "Swift",
-            "p"
-          ],
-          [
-            "AppKit",
-            "t"
-          ],
-          [
-            "WeatherKit",
-            "y"
-          ],
-          [
-            "Open Source",
-            "g"
-          ]
-        ]
-      }
+          "Swift",
+          "AppKit",
+          "WeatherKit",
+          "Open Source"
+        ],
+        "tint": "#12a0bc"
+      },
+      "category": "Mac notch companion"
     },
     {
       "slug": "itsworthmore",
@@ -118,12 +84,12 @@
       "url": "https://itsworthmore.com",
       "icon": "assets/icons/itsworthmore.png",
       "platform": "Web",
-      "accent": "t",
       "desc": "Trade-in and buyback platform for used electronics: instant quotes and fast payouts.",
       "tags": [
         "Laravel",
         "reCommerce"
-      ]
+      ],
+      "category": "Electronics trade-in"
     },
     {
       "slug": "listergenius",
@@ -131,13 +97,13 @@
       "url": "https://listergenius.com",
       "icon": "assets/icons/listergenius.png",
       "platform": "SaaS",
-      "accent": "v",
       "desc": "Inventory, listing and order management for resellers, syncing eBay, Amazon and Walmart.",
       "tags": [
         "Laravel",
         "SaaS"
       ],
-      "status": "Coming soon"
+      "status": "Coming soon",
+      "category": "Inventory management"
     },
     {
       "slug": "feevio",
@@ -145,12 +111,12 @@
       "url": "https://apps.apple.com/us/app/feevio/id6759834831",
       "icon": "assets/icons/feevio.png",
       "platform": "iOS",
-      "accent": "p",
       "desc": "10 pinnable calculators for taxes, margins, fees and tips, with marketplace presets.",
       "tags": [
         "SwiftUI",
         "watchOS"
-      ]
+      ],
+      "category": "Seller calculators"
     },
     {
       "slug": "zenful-youth",
@@ -158,12 +124,12 @@
       "url": "https://apps.apple.com/us/app/zenful-youth/id6761267909",
       "icon": "assets/icons/zenful-youth.png",
       "platform": "iOS",
-      "accent": "v",
       "desc": "Guided meditations written on device for whatever's on your mind, read by a calm voice.",
       "tags": [
         "SwiftUI",
         "Foundation Models"
-      ]
+      ],
+      "category": "Guided meditation"
     },
     {
       "slug": "cage-break",
@@ -171,12 +137,12 @@
       "url": "https://apps.apple.com/us/app/cage-break-rescue-run/id6786849290",
       "icon": "assets/icons/cage-break.png",
       "platform": "Game",
-      "accent": "g",
       "desc": "A cozy brick-breaker with an animal-rescue heart. 10 worlds, 40 animals, no ads.",
       "tags": [
         "SpriteKit",
         "Game Center"
-      ]
+      ],
+      "category": "Arcade game"
     },
     {
       "slug": "piece-of-mind",
@@ -184,12 +150,12 @@
       "url": "https://apps.apple.com/us/app/piece-of-mind-picture-puzzles/id6792975520",
       "icon": "assets/icons/piece-of-mind.png",
       "platform": "Game",
-      "accent": "g",
       "desc": "A calm jigsaw built from your own photos. Offline and private.",
       "tags": [
         "SwiftData",
         "PhotosUI"
-      ]
+      ],
+      "category": "Photo puzzles"
     },
     {
       "slug": "lunopeak",
@@ -198,12 +164,12 @@
       "icon": "assets/icons/lunopeak.png",
       "platform": "Desktop",
       "cask": "lunopeak",
-      "accent": "y",
       "desc": "Local-first dashboard for every Claude Code, Codex and Cursor session. Free and open source.",
       "tags": [
         "Rust",
         "MIT"
-      ]
+      ],
+      "category": "AI usage dashboard"
     },
     {
       "slug": "sift",
@@ -212,12 +178,12 @@
       "icon": "assets/icons/sift.png",
       "platform": "Desktop",
       "cask": "sift",
-      "accent": "t",
       "desc": "Safely free up disk space, including what AI coding tools leave behind. Free and open source.",
       "tags": [
         "Rust",
         "MIT"
-      ]
+      ],
+      "category": "Disk cleanup"
     },
     {
       "slug": "chillmac",
@@ -226,12 +192,12 @@
       "icon": "assets/icons/chillmac.png",
       "platform": "macOS",
       "cask": "chillmac",
-      "accent": "y",
       "desc": "Menu bar system monitor and fan control for Apple Silicon and Intel.",
       "tags": [
         "SwiftUI",
         "IOKit"
-      ]
+      ],
+      "category": "System monitoring"
     },
     {
       "slug": "demarkup",
@@ -239,12 +205,12 @@
       "url": "https://chromewebstore.google.com/detail/demarkup/dmajejnedpjiecfnpmmemkgnkideecfg",
       "icon": "assets/icons/demarkup.png",
       "platform": "Chrome",
-      "accent": "v",
       "desc": "Any webpage to clean Markdown in one click, with an LLM-ready mode.",
       "tags": [
         "Manifest V3",
         "Open Source"
-      ]
+      ],
+      "category": "Markdown converter"
     }
   ],
   "technologies": [
