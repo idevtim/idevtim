@@ -142,7 +142,7 @@ async function imageURI(file, w, h, { format = 'png', position = 'top' } = {}) {
   if (imageCache.has(k)) return imageCache.get(k);
   // 2x for retina; cover-cropped here so the SVG needs no preserveAspectRatio tricks
   let img = sharp(path.join(ROOT, file), { density: 300 }).resize(Math.round(w * 2), Math.round(h * 2), { fit: 'cover', position });
-  img = format === 'jpeg' ? img.jpeg({ quality: 82, mozjpeg: true }) : img.png({ palette: true, quality: 92, compressionLevel: 9 });
+  img = format === 'webp' ? img.webp({ quality: 82 }) : img.png({ palette: true, quality: 92, compressionLevel: 9 });
   const uri = `data:image/${format};base64,${(await img.toBuffer()).toString('base64')}`;
   imageCache.set(k, uri);
   return uri;
@@ -380,7 +380,7 @@ async function about() {
   const lh = M ? 23 : 26;
   const doc = new Doc(W);
   const parts = [
-    await image(doc, 'assets/profile.jpg', pad, pad, photo, photo, M ? 14 : 20, { format: 'jpeg', position: 'centre' }),
+    await image(doc, 'assets/profile.webp', pad, pad, photo, photo, M ? 14 : 20, { format: 'webp', position: 'centre' }),
     title(doc, 'Timothy Murphy', M ? pad + photo + 14 : x, M ? 50 : 56, M ? 24 : 32),
     doc.text('inter600', 14, 'Full-stack developer', M ? pad + photo + 14 : x, M ? 73 : 81, { fill: C.accent }),
   ];
