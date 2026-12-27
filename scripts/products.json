@@ -15,8 +15,8 @@
       ],
       "featured": {
         "shot": "assets/shots/lunodb.png",
-        "kicker": "Desktop 2.19 · iOS 2.1 · 24 databases",
-        "desc": "Query 24 databases in plain English. For private data, run AI locally with Ollama or Apple Intelligence. Desktop 2.19 adds a Simplified Chinese interface, AI replies in Chinese and saved column widths.",
+        "kicker": "Desktop 2.20 · iOS 2.1 · 24 databases",
+        "desc": "Query 24 databases in plain English. For private data, run AI locally with Ollama or Apple Intelligence. Desktop 2.20 adds Claude 5.6, GPT-6.3 and Gemini 4, and keeps read-only connections read-only on your phone.",
         "tags": [
           "Electron",
           "React Native",
