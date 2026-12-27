@@ -224,13 +224,16 @@ async function hero() {
   const art = M ? 208 : 384;
   const artX = M ? (W - art) / 2 : W - art - 8;
   const artY = M ? 340 : 53;
+  const brandY = M ? 45 : 53;
+  const brandSpacing = -22 * .03;
+  const timX = pad + 41 + measure('inter700', 22, 'iDEV', brandSpacing);
   const parts = [
     glow(doc, W, h, { cx: .79, cy: M ? .86 : .55, rx: .86, ry: .91, color: MINT, alpha: .12 }),
     grid(doc, W, h, MINT, .055, M ? 35 : 49),
     `<g class="knot">${await image(doc, 'assets/trefoil.webp', artX, artY, art, art, 0)}</g>`,
     await image(doc, 'assets/logo.svg', pad, M ? 21 : 29, 32, 32, 0),
-    title(doc, 'iDEV', pad + 41, M ? 45 : 53, 22, '#fff'),
-    title(doc, 'Tim', pad + 41 + measure('inter700', 22, 'iDEV', -1.21), M ? 45 : 53, 22, MINT),
+    doc.text('inter700', 22, 'iDEV', pad + 41, brandY, { fill: '#fff', ls: brandSpacing }),
+    doc.text('inter700', 22, 'Tim', timX, brandY, { fill: MINT, ls: brandSpacing }),
   ];
   const status = M ? 'Available' : 'Available for new projects';
   const sx = W - pad - measure('inter500', 13, status);
